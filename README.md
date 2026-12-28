@@ -2,7 +2,7 @@
 
 SP Bot für Mac, Windows und Linux. Alle Versionen mit Anleitung stehen unter [Releases](https://github.com/solutionplus-dev/sp-bot-apps/releases).
 
-- **Android:** [Google Play](https://play.google.com/store/apps/details?id=io.solutionplus.agents) (Deutschland, Österreich, Schweiz)
+- **Android:** [Google Play](https://play.google.com/store/apps/details?id=io.solutionplus.agents) (jetzt in Deutschland, Österreich und der Schweiz, in allen anderen Ländern nach der Prüfung durch Google)
 - **Im Browser:** [bot.solutionplus.io](https://bot.solutionplus.io)
 - **Hilfe:** [bot.solutionplus.io/help/de](https://bot.solutionplus.io/help/de/)
 
@@ -10,7 +10,7 @@ SP Bot für Mac, Windows und Linux. Alle Versionen mit Anleitung stehen unter [R
 
 SP Bot for Mac, Windows and Linux. Every version, with install steps, is under [Releases](https://github.com/solutionplus-dev/sp-bot-apps/releases).
 
-- **Android:** [Google Play](https://play.google.com/store/apps/details?id=io.solutionplus.agents) (Germany, Austria, Switzerland)
+- **Android:** [Google Play](https://play.google.com/store/apps/details?id=io.solutionplus.agents) (now in Germany, Austria and Switzerland, in all other countries after Google's review)
 - **In the browser:** [bot.solutionplus.io](https://bot.solutionplus.io)
 - **Help:** [bot.solutionplus.io/help/en](https://bot.solutionplus.io/help/en)
 
